@@ -12,7 +12,6 @@ Lightweight local retrieval-augmented generation (RAG) notebooks in VS Code/Jupy
 - `query_acct_logs.ipynb` — Accounting log queries, AI model and textfiles stays strictly offline, this block of code contains a download of GPT2 model, offline prompt, so information and files stay private. 
 ![alt text](image.png)
 - `query_books.ipynb` — online prompt with gemini, query original texts, also generates an answer from gemini. need to set up your own google api in .env 
-![alt text](image-1.png)
 ![alt text](image-2.png)
 
 ## Setup

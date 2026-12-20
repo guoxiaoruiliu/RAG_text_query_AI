@@ -23,10 +23,9 @@ chroma_db/
 .env
 .vscode/
 
-
+# files and directories to ignore
 notes/real_je.md
 notes_books_logs/real_je.md
-
-RAG codes FYI
 TEST_QUERIES_2025.md
 PROJECT_USE_CASE.md
+RAG codes FYI

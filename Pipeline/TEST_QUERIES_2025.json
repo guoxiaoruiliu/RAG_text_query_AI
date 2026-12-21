@@ -1,0 +1,58 @@
+[
+  {
+    "question": "What happened in February at the Aalen factory in the fixed-asset account? I remember a fluctuation around two million.",
+    "answer": "JE-2025-02-731 involved Aalen Machinery & Equipment with an approximately €2.04m duplicate GL increase versus the fixed-asset subledger. An ERP timeout/retry posted one assembly-line invoice twice to the GL, and only one valid asset/invoice remained after reversing the duplicate; ERP Support, AP, and Fixed Asset Accounting confirmed and reconciled it."
+  },
+  {
+    "question": "Was the roughly €2.04 million Aalen variance a real second asset?",
+    "answer": "No. The fictional note says the same invoice was posted twice in the GL after a timeout/retry, while the subledger showed one asset addition; only the duplicate GL posting was reversed."
+  },
+  {
+    "question": "Why was there a special JE in March 2025?",
+    "answer": "JE-2025-03-885 was recorded because QA found harness connectors outside customer tolerance with a customer claim still pending. The estimate covered expected rework/recovery costs, and QA, Customer Service, Sales, and Legal were involved."
+  },
+  {
+    "question": "Why was the February overtime not in payroll?",
+    "answer": "The late shift change created overtime after payroll cutoff. Plant HR and supervisors approved time sheets, and the cost was accrued in February and reversed against March payroll."
+  },
+  {
+    "question": "What caused the April manual intercompany entry?",
+    "answer": "The billing batch stopped due to a currency-table lock, leaving April charges missing. ERP Support reran the job on May 2, and Intercompany Accounting reconciled the output."
+  },
+  {
+    "question": "Which incident involved a factory machine repair?",
+    "answer": "In May, a production press failed and was repaired before close while the vendor invoice was pending. Maintenance provided a signed work order and estimate, and the accrual was reversed against the June invoice."
+  },
+  {
+    "question": "Why did the June supplier rebate need an accrual?",
+    "answer": "H1 purchases crossed a supplier volume threshold while the credit note had not arrived. Procurement confirmed eligible volume, and the estimate was to be checked against a supplier confirmation and credit note."
+  },
+  {
+    "question": "What happened with the July currency adjustment?",
+    "answer": "The month-end FX-rate feed failed for several currencies. Treasury supplied approved July 31 rates, AP balances were manually revalued, and the corrected system report was checked for duplicates."
+  },
+  {
+    "question": "Why was inventory written off in August?",
+    "answer": "A cycle count found packaging damaged by a roof leak in Zone B that could not be used. Warehouse retained a signed count sheet and opened a facilities ticket."
+  },
+  {
+    "question": "What changed for the September legal provision?",
+    "answer": "New settlement information changed the estimate for a former-site employee dispute. Legal supplied a revised estimate, and the amount was to be reviewed again at year-end."
+  },
+  {
+    "question": "Why were October shipments not invoiced on time?",
+    "answer": "An EDI outage delayed delivery confirmations for three Oct 31 shipments. Billing checked delivery terms, and eligible sales and related cost were recorded as unbilled activity expected to reverse after invoices posted."
+  },
+  {
+    "question": "Explain the November entry to a non-accountant.",
+    "answer": "The utility provider's estimate was too low during colder weather. Facilities supplied meter readings and Procurement supplied the tariff, so the close team added an estimate and planned to compare it to the actual bill."
+  },
+  {
+    "question": "What year-end amounts were recorded in December and why?",
+    "answer": "HR finalized bonus and unused-leave estimates after payroll cutoff, and Tax provided a year-end update. Approved schedules supported the accrual and separate tax adjustment, with bonus/leave amounts to be reconciled in Q1."
+  },
+  {
+    "question": "Which entries were temporary estimates, and what later evidence was expected?",
+    "answer": "Examples include January freight/customs invoices, February payroll, May repair invoice, June supplier credit note, October EDI invoices, and November utility bill. Answers should name each individual entry and its stated follow-up rather than claiming all entries reversed."
+  }
+]
